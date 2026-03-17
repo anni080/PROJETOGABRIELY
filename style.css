@@ -1,0 +1,66 @@
+/* Reset básico para remover margens padrão */
+* {
+    margin: 0;
+        padding: 0;
+            box-sizing: border-box;
+            }
+
+            body {
+                background-color: #f0f0f0; /* Cor de fundo da página externa */
+                    display: flex;
+                        justify-content: center;
+                            align-items: center;
+                                min-height: 100vh;
+                                    font-family: 'Montserrat', sans-serif;
+                                    }
+
+                                    .card {
+                                        background-color: #FFCEE3; /* Cor rosa extraída do seu Figma */
+                                            width: 463px;
+                                                height: 672px;
+                                                    display: flex;
+                                                        flex-direction: column;
+                                                            align-items: center;
+                                                                padding: 40px 20px;
+                                                                    text-align: center;
+                                                                        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+                                                                        }
+
+                                                                        .titulo {
+                                                                            font-family: 'Playfair Display', serif;
+                                                                                font-size: 2.5rem;
+                                                                                    letter-spacing: 4px;
+                                                                                        color: #000;
+                                                                                            margin-bottom: 10px;
+                                                                                                text-transform: uppercase;
+                                                                                                }
+
+                                                                                                .slogan {
+                                                                                                    font-family: 'Playfair Display', serif;
+                                                                                                        font-style: italic;
+                                                                                                            font-size: 2rem;
+                                                                                                                line-height: 1.2;
+                                                                                                                    margin-bottom: 30px;
+                                                                                                                        color: #000;
+                                                                                                                        }
+
+                                                                                                                        .imagem-container {
+                                                                                                                            width: 320px;
+                                                                                                                                height: 320px;
+                                                                                                                                    overflow: hidden;
+                                                                                                                                        margin-bottom: 30px;
+                                                                                                                                        }
+
+                                                                                                                                        .imagem-container img {
+                                                                                                                                            width: 100%;
+                                                                                                                                                height: 100%;
+                                                                                                                                                    object-fit: cover; /* Faz a imagem preencher o quadrado sem distorcer */
+                                                                                                                                                    }
+
+                                                                                                                                                    .chamada {
+                                                                                                                                                        font-size: 1.8rem;
+                                                                                                                                                            font-weight: bold;
+                                                                                                                                                                color: #000;
+                                                                                                                                                                    margin-top: auto; /* Empurra o texto para baixo */
+                                                                                                                                                                        padding-bottom: 20px;
+                                                                                                                                                                        }
